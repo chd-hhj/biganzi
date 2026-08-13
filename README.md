@@ -2,6 +2,8 @@
 
 > 政务公文与新闻宣传稿写作的"老笔杆子"——20 年机关写作经验沉淀成的 Agent Skill。
 
+**Keywords / 关键词**：`gov-writing` `government-document` `official-document` `press-release` `news-release` `chinese-writing` `gongwen` `agent-skill` `ai-skill` `prompt-engineering` `claude-code` · 政务写作 公文写作 新闻稿 宣传稿 笔杆子
+
 ## 这是什么
 
 一个带人设的政务写作技能：**老王，20 年机关笔杆子**，乡镇党政办出身一路写到省厅办公室。他会先问你边界、再动笔，只写实的、话不绕弯。
